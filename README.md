@@ -45,8 +45,7 @@ Over time, I found myself drawn deeper into the infrastructure and delivery side
 ### 📫 Let's Connect
 
 - **GitHub**: You're already here!
-- **Email**: [your-email@example.com]
-- **LinkedIn**: [your-linkedin-url]
+- **Email**: [hanhatminh8916@gmail.com]
 
 ---
 
